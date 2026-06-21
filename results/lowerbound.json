@@ -1,0 +1,70 @@
+{
+  "bias": 0.15,
+  "alpha": 0.1,
+  "rows": [
+    {
+      "n_per_group": 6000,
+      "marginal_accepted_error": 0.13924050632911392,
+      "worst_group_error": 0.19696969696969696
+    },
+    {
+      "n_per_group": 12000,
+      "marginal_accepted_error": 0.09547738693467336,
+      "worst_group_error": 0.14427860696517414
+    },
+    {
+      "n_per_group": 24000,
+      "marginal_accepted_error": 0.12006861063464837,
+      "worst_group_error": 0.22545454545454546
+    },
+    {
+      "n_per_group": 48000,
+      "marginal_accepted_error": 0.08478260869565217,
+      "worst_group_error": 0.14227642276422764
+    },
+    {
+      "n_per_group": 96000,
+      "marginal_accepted_error": 0.09148397976391232,
+      "worst_group_error": 0.15527426160337554
+    }
+  ],
+  "persistent_gap_min": 0.042276422764227634,
+  "marginal_near_alpha": true,
+  "worst_group_exceeds_alpha_all_n": true,
+  "analytic_gap": {
+    "form": "worst-group = marginal + b*(G-1)/G",
+    "G": 2,
+    "bias_sweep": [
+      {
+        "bias": 0.05,
+        "predicted_gap": 0.025,
+        "observed_gap_mean": 0.024168404244607034,
+        "observed_gap_sd": 0.002771779806345117
+      },
+      {
+        "bias": 0.1,
+        "predicted_gap": 0.05,
+        "observed_gap_mean": 0.049369726980241,
+        "observed_gap_sd": 0.003868961640172358
+      },
+      {
+        "bias": 0.15,
+        "predicted_gap": 0.075,
+        "observed_gap_mean": 0.06841571106606864,
+        "observed_gap_sd": 0.008469268215128205
+      }
+    ],
+    "max_dev": 0.0065842889339313565,
+    "matches": true,
+    "hypothesis": "groups share a common confidence distribution (equal coverage over the common accept region, w_g=1/G)",
+    "out_of_scope": {
+      "bias": 0.1,
+      "in_scope_predicted_gap": 0.05,
+      "observed_gap_mean": 0.007810280996416128,
+      "observed_gap_sd": 0.003475177537263249,
+      "departs_from_in_scope": true,
+      "note": "divergent per-group confidence distributions (unequal coverage); the coverage-weighted gap departs from b(G-1)/G, confirming the common-distribution hypothesis is load-bearing"
+    }
+  },
+  "note": "any group-blind rule has worst-group error = marginal + b*(G-1)/G (b the per-confidence error gap); the predicted gap matches the measured one across a bias sweep, and is independent of calibration size n"
+}

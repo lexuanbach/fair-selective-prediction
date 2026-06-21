@@ -1,0 +1,28 @@
+{
+  "alpha": 0.1,
+  "delta": 0.1,
+  "rows": [
+    {
+      "grid": "linear [0.3,0.99]",
+      "worst": 0.08614627285513361,
+      "coverage": 0.8023850957109223
+    },
+    {
+      "grid": "linear [0.5,0.99]",
+      "worst": 0.0867430441898527,
+      "coverage": 0.8036134711843587
+    },
+    {
+      "grid": "linear [0.7,0.99]",
+      "worst": 0.08743741995575736,
+      "coverage": 0.7888729655031221
+    },
+    {
+      "grid": "per-group quantiles",
+      "worst": 0.08493570838740121,
+      "coverage": 0.7978810523083223
+    }
+  ],
+  "control_all": true,
+  "note": "worst-group control holds across grid lower bounds and a data-driven quantile grid; coverage is nearly invariant, so the fixed [0.5,0.99] grid is not load-bearing"
+}

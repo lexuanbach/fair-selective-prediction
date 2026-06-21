@@ -1,0 +1,30 @@
+{
+  "R": 500,
+  "alpha": 0.1,
+  "delta": 0.1,
+  "synthetic_only": true,
+  "violation_rate": {
+    "global": 0.918,
+    "global_conformal": 0.2,
+    "group_conditional": 0.01,
+    "group_conditional_fixedseq": 0.0
+  },
+  "violation_ci95": {
+    "global": [
+      0.8904010568890371,
+      0.9405145362644117
+    ],
+    "global_conformal": [
+      0.1658001258438328,
+      0.237791830279907
+    ],
+    "group_conditional": [
+      0.0032547214070242523,
+      0.02318138806965964
+    ],
+    "group_conditional_fixedseq": [
+      0.0,
+      0.007350610051907784
+    ]
+  }
+}

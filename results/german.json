@@ -1,0 +1,22 @@
+{
+  "dataset": "credit-g",
+  "group_attr": "sex",
+  "alpha": 0.1,
+  "delta": 0.1,
+  "n_seeds": 5,
+  "global_worst_mean": 0.09285281385281385,
+  "global_worst_max": 0.16666666666666666,
+  "global_worst_seeds": [
+    0.045454545454545456,
+    0.10714285714285714,
+    0.02,
+    0.125,
+    0.16666666666666666
+  ],
+  "global_coverage_mean": 0.24289276807980048,
+  "global_violates_n": 3,
+  "ours_coverage_mean": 0.0,
+  "ours_fully_defers": true,
+  "min_group_test_size_mean": 125.4,
+  "note": "small real dataset: ours cannot certify any per-group threshold and defers (fails safe); global keeps accepting and its worst-group risk is uncontrolled, exceeding the target on a majority of seeds (up to global_worst_max)."
+}

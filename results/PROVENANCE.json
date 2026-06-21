@@ -1,0 +1,162 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "matplotlib": "3.10.9",
+      "sklearn": "1.9.0",
+      "pandas": "3.0.3",
+      "mlx": null,
+      "torch": "2.12.0"
+    }
+  },
+  "results_dir": "results",
+  "digests": {
+    "conservatism.json": {
+      "sha256": "d6cce8b069ab7a7bcac7856a803025324e61299666e15af105e4e2420a0679c8",
+      "bytes": 1065
+    },
+    "deferral.json": {
+      "sha256": "68e4883d85272fd9951bca0e78f7e9064e080b9bc73760a1a03be22125666dec",
+      "bytes": 1438
+    },
+    "german.json": {
+      "sha256": "4d30a987bf888e180eacafa73d43ac8a5b1b3d5049b60ce12cc0fbe8eeef6543",
+      "bytes": 717
+    },
+    "grid_robustness.json": {
+      "sha256": "e47017ca3f2c8954f7289ab7b3a1a771d2dfd57a204c4f210e1dd128fcad78e0",
+      "bytes": 734
+    },
+    "lowerbound.json": {
+      "sha256": "4c14c8c366bc92789e33b3953abea5ca4687a183356332e25013e4aa27b824a7",
+      "bytes": 2306
+    },
+    "ltt_overhead.json": {
+      "sha256": "9e92127db80a3ab98a80edfbc868f323786ede3cf971fa50dcef4e44f4c71c5c",
+      "bytes": 158
+    },
+    "multiseed.json": {
+      "sha256": "641def0c1abc0c6b2484abcfe259a2722b52727ebdaf5ec906569b1d8c0790e1",
+      "bytes": 3273
+    },
+    "results_adult_race.json": {
+      "sha256": "ac5a76b192caf1b32c5c30b822d9c03cba90c87425c381a3033a4a99b03cf73f",
+      "bytes": 3534
+    },
+    "results_adult_sex.json": {
+      "sha256": "0e24b924969fc2a60e5c484baeb06563db5fe6b7bd0d3a89f0f6279faf6047c0",
+      "bytes": 2605
+    },
+    "results_adult_sex_race.json": {
+      "sha256": "c4ed6d16fe05e0992be994d7bc9c17b76be87ea366c5c6406bf0d6060fb9750b",
+      "bytes": 5529
+    },
+    "results_bank_age.json": {
+      "sha256": "2627e1f3c5a21f0addf770a9f396b8a4cb4cd7a8a94cb1e1f7c3695f6b516fea",
+      "bytes": 2828
+    },
+    "results_synth.json": {
+      "sha256": "7456c89859e84f316d64db72167fb9a1d3c1a60587eb1fdf987800c140b282d1",
+      "bytes": 2434
+    },
+    "sensitivity.json": {
+      "sha256": "f606cef9df51b1a82c4354994d4439170b5e133052bf385698dd14b856e86213",
+      "bytes": 853
+    },
+    "shift.json": {
+      "sha256": "59bcbcae819d48264285326f1b21bf3d03129963ac79d6dd7329301c38110cf9",
+      "bytes": 1191
+    },
+    "shift_recover.json": {
+      "sha256": "055109d0d2bea00f2f2a5ffddbedc0256ec7297071bd257549be55a15512c196",
+      "bytes": 1061
+    },
+    "table_adult_race.tex": {
+      "sha256": "f68f489a82cc06049ad3cdea9d6aff3fbe3e35bee12711835423dd7bfbd79959",
+      "bytes": 464
+    },
+    "table_adult_race_groups.tex": {
+      "sha256": "8a140e1f8fbddd062d2e79f2595edb2a16a515b09330e6fa87ca4e95bcc8807e",
+      "bytes": 556
+    },
+    "table_adult_sex.tex": {
+      "sha256": "2bd9c9217752a73e9d81bf9314a6bcef63171a6c6563e0a89f9b8f9fa81c3270",
+      "bytes": 464
+    },
+    "table_adult_sex_groups.tex": {
+      "sha256": "8186df77ac709c342a55b996ab7c779c6b28fe453c21dc84a8b5269505783795",
+      "bytes": 308
+    },
+    "table_adult_sex_race.tex": {
+      "sha256": "4d050370bfd119bab6b4c02f15719ee7743bda051da4c0c46a0b8eace2a1ba7d",
+      "bytes": 464
+    },
+    "table_adult_sex_race_groups.tex": {
+      "sha256": "9f05a6650af93221e962046cb3af96c97ff9b40ad913712d53ffaa1d7f45279f",
+      "bytes": 982
+    },
+    "table_bank_age.tex": {
+      "sha256": "49699a5dcb6de10c3378edc98168589a2a7b48ea4e892719683da51df101169b",
+      "bytes": 464
+    },
+    "table_bank_age_groups.tex": {
+      "sha256": "6a9cd8f5594717ff3066360dd7a183233a4da5e8ef2f8f348fbc0d47ab7b7be0",
+      "bytes": 393
+    },
+    "table_conservatism.tex": {
+      "sha256": "3e58751fb7f39b620783ec0d6e86a5ee3aa501fe017bb8ce21342520017bed7a",
+      "bytes": 420
+    },
+    "table_german.tex": {
+      "sha256": "626399ac6f27eacddbcf549e914c36579bb5343a8555a52bb16f282e3bb8e6ad",
+      "bytes": 393
+    },
+    "table_grid_robustness.tex": {
+      "sha256": "90f3379b345a787771e84156605954d2bd994d121721ffceac86d9c48b50ee6e",
+      "bytes": 263
+    },
+    "table_multiseed.tex": {
+      "sha256": "864eb3709c042d36553ab0bc82be3e1c873c14f43d55cc63b7834394c96c6d82",
+      "bytes": 399
+    },
+    "table_sensitivity.tex": {
+      "sha256": "d8932ece32b006f898b3c80d6884fbb8a2cf863544f8c98cee047eded35e9818",
+      "bytes": 423
+    },
+    "table_shift.tex": {
+      "sha256": "8933d584fd4532f973e3656275a2abd96ddbce1da23a754a69aa6bbfa5f97df9",
+      "bytes": 434
+    },
+    "table_shift_recover.tex": {
+      "sha256": "c4ed4aea5848196d651064b5362649182ce51001d467bea4f53dfbe569dbbdea",
+      "bytes": 459
+    },
+    "table_synth.tex": {
+      "sha256": "ea7906f48fd74e356cb56c79068e0e37b71ef415bee5c803ba39e262da2adccc",
+      "bytes": 464
+    },
+    "table_synth_groups.tex": {
+      "sha256": "2118e78fa1884805cc62bfa457aae8ffb045cd9a7764afdd0cd3a01dde8b05e3",
+      "bytes": 291
+    },
+    "table_validity.tex": {
+      "sha256": "e330fbce1a3331f1ff915e2ab59d0354246d6ad76210838df85bc262b6603af8",
+      "bytes": 434
+    },
+    "table_validity_smoke.tex": {
+      "sha256": "dffe97d68aabd6fcbee3191b9d2a0ed0563ea49ee5081b280330106f4abc3dc4",
+      "bytes": 308
+    },
+    "validity.json": {
+      "sha256": "703c3710f328d2c06e8f896da68a142d99fad5db8731d2b4afffbfc30b244d82",
+      "bytes": 571
+    },
+    "validity_smoke.json": {
+      "sha256": "33b0499a345d7b56f8cc16f63a5db2e105139ac089adf530691f313ffa992aac",
+      "bytes": 152
+    }
+  }
+}

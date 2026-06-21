@@ -1,0 +1,144 @@
+{
+  "dataset": "adult_race",
+  "groups": [
+    "Amer-Indian-Eskimo",
+    "Asian-Pac-Islander",
+    "Black",
+    "Other",
+    "White"
+  ],
+  "base_acc": 0.8703825918996355,
+  "alpha": 0.1,
+  "delta": 0.1,
+  "lambda_global": 0.6030174139302881,
+  "lambda_global_conformal": 0.64,
+  "lambda_group": {
+    "Amer-Indian-Eskimo": 0.66,
+    "Asian-Pac-Islander": 0.91,
+    "Black": 0.55,
+    "Other": 1.000000001,
+    "White": 0.65
+  },
+  "global": {
+    "coverage": 0.9077182925580919,
+    "selective_error": 0.09551733859599662,
+    "worst_group_error": 0.1259259259259259,
+    "group_error": {
+      "Amer-Indian-Eskimo": 0.05641025641025641,
+      "Asian-Pac-Islander": 0.1259259259259259,
+      "Black": 0.05549450549450549,
+      "Other": 0.06097560975609756,
+      "White": 0.1001598295151838
+    },
+    "group_coverage": {
+      "Amer-Indian-Eskimo": 0.9375,
+      "Asian-Pac-Islander": 0.9106239460370995,
+      "Black": 0.9604221635883905,
+      "Other": 0.9371428571428572,
+      "White": 0.9009419811603768
+    },
+    "coverage_gap": 0.05948018242801367
+  },
+  "global_conformal": {
+    "coverage": 0.8767018118538233,
+    "selective_error": 0.08476852122132057,
+    "worst_group_error": 0.12,
+    "group_error": {
+      "Amer-Indian-Eskimo": 0.047619047619047616,
+      "Asian-Pac-Islander": 0.12,
+      "Black": 0.050696378830083565,
+      "Other": 0.055900621118012424,
+      "White": 0.08852617746732139
+    },
+    "group_coverage": {
+      "Amer-Indian-Eskimo": 0.9086538461538461,
+      "Asian-Pac-Islander": 0.8853288364249579,
+      "Black": 0.9472295514511874,
+      "Other": 0.92,
+      "White": 0.8675226495470091
+    },
+    "coverage_gap": 0.07970690190417828
+  },
+  "group_conditional": {
+    "coverage": 0.8543351417750026,
+    "selective_error": 0.08147615624251138,
+    "worst_group_error": 0.08528486543166724,
+    "group_error": {
+      "Amer-Indian-Eskimo": 0.03783783783783784,
+      "Asian-Pac-Islander": 0.048295454545454544,
+      "Black": 0.0627027027027027,
+      "Other": NaN,
+      "White": 0.08528486543166724
+    },
+    "group_coverage": {
+      "Amer-Indian-Eskimo": 0.8894230769230769,
+      "Asian-Pac-Islander": 0.5935919055649241,
+      "Black": 0.9762532981530343,
+      "Other": 0.0,
+      "White": 0.8582828343433131
+    },
+    "coverage_gap": 0.9762532981530343
+  },
+  "worst_group_ci": {
+    "global": [
+      0.1259259259259259,
+      0.10085332000888297,
+      0.15206706622209085
+    ],
+    "global_conformal": [
+      0.12,
+      0.09193245778611632,
+      0.14744955420840303
+    ],
+    "group_conditional": [
+      0.08528486543166724,
+      0.08059526043156849,
+      0.08968939212509763
+    ]
+  },
+  "alpha_sweep": {
+    "alpha": [
+      0.02,
+      0.04,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2
+    ],
+    "global": [
+      0.04672897196261682,
+      0.07971014492753623,
+      0.09740259740259741,
+      0.11530815109343936,
+      0.1259259259259259,
+      0.14685314685314685,
+      0.1551433389544688,
+      0.1551433389544688,
+      0.1551433389544688,
+      0.1551433389544688
+    ],
+    "group_conditional": [
+      0.011369378473976757,
+      0.030638541567242532,
+      0.05023783693565885,
+      0.06875,
+      0.08528486543166724,
+      0.10742619326310314,
+      0.12624747443825385,
+      0.13403731925361492,
+      0.13403731925361492,
+      0.13403731925361492
+    ]
+  },
+  "group_sizes": {
+    "Amer-Indian-Eskimo": 208,
+    "Asian-Pac-Islander": 593,
+    "Black": 1895,
+    "Other": 175,
+    "White": 16667
+  }
+}

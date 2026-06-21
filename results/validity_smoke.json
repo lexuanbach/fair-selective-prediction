@@ -1,0 +1,10 @@
+{
+  "R": 100,
+  "alpha": 0.1,
+  "delta": 0.1,
+  "violation_rate": {
+    "global": 1.0,
+    "global_conformal": 0.87,
+    "group_conditional": 0.02
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "dataset": "adult_sex_race",
+  "groups": [
+    "Female+Amer-Indian-Eskimo",
+    "Female+Asian-Pac-Islander",
+    "Female+Black",
+    "Female+Other",
+    "Female+White",
+    "Male+Amer-Indian-Eskimo",
+    "Male+Asian-Pac-Islander",
+    "Male+Black",
+    "Male+Other",
+    "Male+White"
+  ],
+  "base_acc": 0.8703825918996355,
+  "alpha": 0.1,
+  "delta": 0.1,
+  "lambda_global": 0.6030174139302881,
+  "lambda_global_conformal": 0.64,
+  "lambda_group": {
+    "Female+Amer-Indian-Eskimo": 1.000000001,
+    "Female+Asian-Pac-Islander": 1.000000001,
+    "Female+Black": 0.5,
+    "Female+Other": 1.000000001,
+    "Female+White": 0.5,
+    "Male+Amer-Indian-Eskimo": 1.000000001,
+    "Male+Asian-Pac-Islander": 0.9199999999999999,
+    "Male+Black": 0.74,
+    "Male+Other": 1.000000001,
+    "Male+White": 0.72
+  },
+  "global": {
+    "coverage": 0.9077182925580919,
+    "selective_error": 0.09551733859599662,
+    "worst_group_error": 0.13896457765667575,
+    "group_error": {
+      "Female+Amer-Indian-Eskimo": 0.04878048780487805,
+      "Female+Asian-Pac-Islander": 0.09826589595375723,
+      "Female+Black": 0.028938906752411574,
+      "Female+Other": 0.03278688524590164,
+      "Female+White": 0.04656813120064791,
+      "Male+Amer-Indian-Eskimo": 0.061946902654867256,
+      "Male+Asian-Pac-Islander": 0.13896457765667575,
+      "Male+Black": 0.0834272829763247,
+      "Male+Other": 0.07766990291262135,
+      "Male+White": 0.12642651582812345
+    },
+    "group_coverage": {
+      "Female+Amer-Indian-Eskimo": 0.9879518072289156,
+      "Female+Asian-Pac-Islander": 0.9664804469273743,
+      "Female+Black": 0.9862579281183932,
+      "Female+Other": 0.9682539682539683,
+      "Female+White": 0.9553191489361702,
+      "Male+Amer-Indian-Eskimo": 0.904,
+      "Male+Asian-Pac-Islander": 0.8864734299516909,
+      "Male+Black": 0.934668071654373,
+      "Male+Other": 0.9196428571428571,
+      "Male+White": 0.8764895190049579
+    },
+    "coverage_gap": 0.11146228822395776
+  },
+  "global_conformal": {
+    "coverage": 0.8767018118538233,
+    "selective_error": 0.08476852122132057,
+    "worst_group_error": 0.1323943661971831,
+    "group_error": {
+      "Female+Amer-Indian-Eskimo": 0.05,
+      "Female+Asian-Pac-Islander": 0.09411764705882353,
+      "Female+Black": 0.02691065662002153,
+      "Female+Other": 0.03333333333333333,
+      "Female+White": 0.04224774405250205,
+      "Male+Amer-Indian-Eskimo": 0.045871559633027525,
+      "Male+Asian-Pac-Islander": 0.1323943661971831,
+      "Male+Black": 0.07621247113163972,
+      "Male+Other": 0.06930693069306931,
+      "Male+White": 0.11207346342481478
+    },
+    "group_coverage": {
+      "Female+Amer-Indian-Eskimo": 0.963855421686747,
+      "Female+Asian-Pac-Islander": 0.9497206703910615,
+      "Female+Black": 0.9820295983086681,
+      "Female+Other": 0.9523809523809523,
+      "Female+White": 0.9431334622823985,
+      "Male+Amer-Indian-Eskimo": 0.872,
+      "Male+Asian-Pac-Islander": 0.857487922705314,
+      "Male+Black": 0.9125395152792413,
+      "Male+Other": 0.9017857142857143,
+      "Male+White": 0.833521788292598
+    },
+    "coverage_gap": 0.14850781001607005
+  },
+  "group_conditional": {
+    "coverage": 0.8036134711843587,
+    "selective_error": 0.07489968791796701,
+    "worst_group_error": 0.0867430441898527,
+    "group_error": {
+      "Female+Amer-Indian-Eskimo": NaN,
+      "Female+Asian-Pac-Islander": NaN,
+      "Female+Black": 0.03382663847780127,
+      "Female+Other": NaN,
+      "Female+White": 0.0655705996131528,
+      "Male+Amer-Indian-Eskimo": NaN,
+      "Male+Asian-Pac-Islander": 0.04716981132075472,
+      "Male+Black": 0.06471306471306472,
+      "Male+Other": NaN,
+      "Male+White": 0.0867430441898527
+    },
+    "group_coverage": {
+      "Female+Amer-Indian-Eskimo": 0.0,
+      "Female+Asian-Pac-Islander": 0.0,
+      "Female+Black": 1.0,
+      "Female+Other": 0.0,
+      "Female+White": 1.0,
+      "Male+Amer-Indian-Eskimo": 0.0,
+      "Male+Asian-Pac-Islander": 0.5120772946859904,
+      "Male+Black": 0.863013698630137,
+      "Male+Other": 0.0,
+      "Male+White": 0.7440201791771767
+    },
+    "coverage_gap": 1.0
+  },
+  "worst_group_ci": {
+    "global": [
+      0.13896457765667575,
+      0.12343224143325489,
+      0.1748103861410727
+    ],
+    "global_conformal": [
+      0.1323943661971831,
+      0.11077821280515891,
+      0.16949400337000692
+    ],
+    "group_conditional": [
+      0.0867430441898527,
+      0.08076313446902796,
+      0.09272022966037718
+    ]
+  },
+  "alpha_sweep": {
+    "alpha": [
+      0.02,
+      0.04,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2
+    ],
+    "global": [
+      0.04838709677419355,
+      0.08053691275167785,
+      0.10927152317880795,
+      0.13353115727002968,
+      0.13896457765667575,
+      0.16455696202531644,
+      0.17632850241545894,
+      0.17632850241545894,
+      0.17632850241545894,
+      0.17632850241545894
+    ],
+    "group_conditional": [
+      0.012167125803489439,
+      0.02923351158645276,
+      0.0527007299270073,
+      0.06945876288659794,
+      0.0867430441898527,
+      0.10027218290691345,
+      0.12446180034044257,
+      0.1408992771989111,
+      0.15972834715117304,
+      0.16482560668000348
+    ]
+  },
+  "group_sizes": {
+    "Female+Amer-Indian-Eskimo": 83,
+    "Female+Asian-Pac-Islander": 179,
+    "Female+Black": 946,
+    "Female+Other": 63,
+    "Female+White": 5170,
+    "Male+Amer-Indian-Eskimo": 125,
+    "Male+Asian-Pac-Islander": 414,
+    "Male+Black": 949,
+    "Male+Other": 112,
+    "Male+White": 11497
+  }
+}

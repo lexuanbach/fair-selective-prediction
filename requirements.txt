@@ -1,0 +1,7 @@
+# CPU-only; no GPU. The whole study runs on a laptop in a few minutes.
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+pandas>=1.5
+matplotlib>=3.7
+# Adult is fetched from OpenML via sklearn.datasets.fetch_openml (cached locally).

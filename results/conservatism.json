@@ -1,0 +1,36 @@
+{
+  "adult_sex": {
+    "bonferroni": {
+      "coverage": 0.843535674071041,
+      "worst_group_error": 0.08794820717131474
+    },
+    "fixed_sequence": {
+      "coverage": 0.8502405568635479,
+      "worst_group_error": 0.09114148068036575
+    },
+    "no_grid_correction": {
+      "coverage": 0.8502405568635479,
+      "worst_group_error": 0.09114148068036575
+    },
+    "effective_alpha_gap": 0.012051792828685265,
+    "coverage_recovered_fixedseq": 0.0067048827925069165,
+    "coverage_recovered_nocorr": 0.0067048827925069165
+  },
+  "adult_sex_race": {
+    "bonferroni": {
+      "coverage": 0.8036134711843587,
+      "worst_group_error": 0.0867430441898527
+    },
+    "fixed_sequence": {
+      "coverage": 0.8199406285187839,
+      "worst_group_error": 0.0896003685362202
+    },
+    "no_grid_correction": {
+      "coverage": 0.8294093561265227,
+      "worst_group_error": 0.0896003685362202
+    },
+    "effective_alpha_gap": 0.013256955810147311,
+    "coverage_recovered_fixedseq": 0.016327157334425246,
+    "coverage_recovered_nocorr": 0.025795884942164005
+  }
+}

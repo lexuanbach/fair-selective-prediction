@@ -1,0 +1,11 @@
+\begin{tabular}{lcccc}
+\toprule
+rule & coverage & marginal risk & worst-group risk [95\% CI] & cov.\ gap \\
+\midrule
+global, Chow (point) & 0.908 & 0.096 & 0.122 [0.116, 0.128] & 0.079 \\
+global, conformal & 0.877 & 0.085 & 0.109 [0.103, 0.115] & 0.108 \\
+group-cond.\ (ours) & 0.844 & 0.078 & 0.088 [0.082, 0.094] & 0.233 \\
+\midrule
+\multicolumn{5}{l}{\itshape target $\alpha=0.1$; \textbf{violation} if worst-group risk $>\alpha$.} \\
+\bottomrule
+\end{tabular}

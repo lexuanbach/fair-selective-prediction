@@ -1,0 +1,57 @@
+{
+  "n_star_floor": 65.56303598034846,
+  "G": 2,
+  "n_grid": 50,
+  "exact_characterization_matches": true,
+  "rows": [
+    {
+      "n_g_cal": 37,
+      "min_cp_upper": 0.31870793094203864,
+      "predicted_deferred": true,
+      "observed_deferred": true
+    },
+    {
+      "n_g_cal": 126,
+      "min_cp_upper": 0.26196541431638015,
+      "predicted_deferred": true,
+      "observed_deferred": true
+    },
+    {
+      "n_g_cal": 510,
+      "min_cp_upper": 0.13097965355449812,
+      "predicted_deferred": true,
+      "observed_deferred": true
+    },
+    {
+      "n_g_cal": 1052,
+      "min_cp_upper": 0.07085155077288198,
+      "predicted_deferred": false,
+      "observed_deferred": false
+    },
+    {
+      "n_g_cal": 2030,
+      "min_cp_upper": 0.09865487183170758,
+      "predicted_deferred": false,
+      "observed_deferred": false
+    },
+    {
+      "n_g_cal": 4128,
+      "min_cp_upper": 0.10035679704980208,
+      "predicted_deferred": true,
+      "observed_deferred": true
+    },
+    {
+      "n_g_cal": 8133,
+      "min_cp_upper": 0.050977640407460875,
+      "predicted_deferred": false,
+      "observed_deferred": false
+    },
+    {
+      "n_g_cal": 16396,
+      "min_cp_upper": 0.050809766732879146,
+      "predicted_deferred": false,
+      "observed_deferred": false
+    }
+  ],
+  "note": "full-deferral iff min-over-grid CP-upper > alpha; floor n* = ln(G|grid|/delta)/ln(1/(1-alpha)); verified exactly across the transition"
+}

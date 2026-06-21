@@ -1,0 +1,48 @@
+{
+  "R": 300,
+  "alpha": 0.1,
+  "delta": 0.1,
+  "b_cal": 0.0,
+  "synthetic_only": true,
+  "rows": [
+    {
+      "shift": 0.0,
+      "violation_rate": 0.02,
+      "violation_ci95": [
+        0.007374162001726412,
+        0.0430210826735169
+      ],
+      "worst_group_mean": 0.06598496447204413
+    },
+    {
+      "shift": 0.02,
+      "violation_rate": 0.13,
+      "violation_ci95": [
+        0.09410119063157062,
+        0.1734048394472331
+      ],
+      "worst_group_mean": 0.07799466056083726
+    },
+    {
+      "shift": 0.05,
+      "violation_rate": 0.46,
+      "violation_ci95": [
+        0.40257639996983535,
+        0.5182212883599113
+      ],
+      "worst_group_mean": 0.10041414777772022
+    },
+    {
+      "shift": 0.1,
+      "violation_rate": 0.64,
+      "violation_ci95": [
+        0.5828439777126657,
+        0.6943602371657656
+      ],
+      "worst_group_mean": 0.1397332354336968
+    }
+  ],
+  "controls_at_zero_shift": true,
+  "degrades_under_shift": true,
+  "note": "group-conditional thresholds calibrated under exchangeability; the minority's test-time over-confidence drifts by `shift`. Validity (<= delta) holds only at shift=0; the violation rate grows with the shift."
+}

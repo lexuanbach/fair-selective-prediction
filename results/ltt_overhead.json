@@ -1,0 +1,6 @@
+{
+  "bonferroni_ms": 8.63,
+  "fixedseq_ms": 6.25,
+  "ratio": 0.73,
+  "note": "both are a single calibration pass over the same grid; overhead is comparable"
+}

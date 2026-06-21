@@ -1,0 +1,57 @@
+=== synthetic (controlled) ===
+ base acc 0.750 | alpha 0.1
+                 rule    cov marg.risk worst.grp  covgap
+   global Chow(point)  0.166     0.098     0.128   0.005
+     global conformal  0.116     0.085     0.115   0.002
+    group-cond (ours)  0.111     0.081     0.081   0.221
+ per-group error (Chow):  {'G0': 0.066, 'G1': 0.128}
+ per-group error (ours):  {'G0': 0.081, 'G1': nan}
+
+=== adult (real, group = sex) ===
+ group sizes: {'Female': 6441, 'Male': 13097}
+ base acc 0.870 | alpha 0.1
+                 rule    cov marg.risk worst.grp  covgap
+   global Chow(point)  0.908     0.096     0.122   0.079
+     global conformal  0.877     0.085     0.109   0.108
+    group-cond (ours)  0.844     0.078     0.088   0.233
+ per-group error (Chow):  {'Female': 0.045, 'Male': 0.122}
+ per-group error (ours):  {'Female': 0.062, 'Male': 0.088}
+
+=== adult (real, group = race) ===
+ group sizes: {'Amer-Indian-Eskimo': 208, 'Asian-Pac-Islander': 593, 'Black': 1895, 'Other': 175, 'White': 16667}
+ base acc 0.870 | alpha 0.1
+                 rule    cov marg.risk worst.grp  covgap
+   global Chow(point)  0.908     0.096     0.126   0.059
+     global conformal  0.877     0.085     0.120   0.080
+    group-cond (ours)  0.854     0.081     0.085   0.976
+ per-group error (Chow):  {'Amer-Indian-Eskimo': 0.056, 'Asian-Pac-Islander': 0.126, 'Black': 0.055, 'Other': 0.061, 'White': 0.1}
+ per-group error (ours):  {'Amer-Indian-Eskimo': 0.038, 'Asian-Pac-Islander': 0.048, 'Black': 0.063, 'Other': nan, 'White': 0.085}
+
+=== adult (real, group = sex_race) ===
+ group sizes: {'Female+Amer-Indian-Eskimo': 83, 'Female+Asian-Pac-Islander': 179, 'Female+Black': 946, 'Female+Other': 63, 'Female+White': 5170, 'Male+Amer-Indian-Eskimo': 125, 'Male+Asian-Pac-Islander': 414, 'Male+Black': 949, 'Male+Other': 112, 'Male+White': 11497}
+ base acc 0.870 | alpha 0.1
+                 rule    cov marg.risk worst.grp  covgap
+   global Chow(point)  0.908     0.096     0.139   0.111
+     global conformal  0.877     0.085     0.132   0.149
+    group-cond (ours)  0.804     0.075     0.087   1.000
+ per-group error (Chow):  {'Female+Amer-Indian-Eskimo': 0.049, 'Female+Asian-Pac-Islander': 0.098, 'Female+Black': 0.029, 'Female+Other': 0.033, 'Female+White': 0.047, 'Male+Amer-Indian-Eskimo': 0.062, 'Male+Asian-Pac-Islander': 0.139, 'Male+Black': 0.083, 'Male+Other': 0.078, 'Male+White': 0.126}
+ per-group error (ours):  {'Female+Amer-Indian-Eskimo': nan, 'Female+Asian-Pac-Islander': nan, 'Female+Black': 0.034, 'Female+Other': nan, 'Female+White': 0.066, 'Male+Amer-Indian-Eskimo': nan, 'Male+Asian-Pac-Islander': 0.047, 'Male+Black': 0.065, 'Male+Other': nan, 'Male+White': 0.087}
+
+=== bank (real, group = age) ===
+ group sizes: {'age31-50': 11622, 'age<=30': 2834, 'age>50': 3629}
+ base acc 0.906 | alpha 0.1
+                 rule    cov marg.risk worst.grp  covgap
+   global Chow(point)  1.000     0.093     0.123   0.000
+     global conformal  0.995     0.091     0.121   0.003
+    group-cond (ours)  0.964     0.080     0.095   0.149
+ per-group error (Chow):  {'age31-50': 0.077, 'age<=30': 0.123, 'age>50': 0.119}
+ per-group error (ours):  {'age31-50': 0.077, 'age<=30': 0.071, 'age>50': 0.095}
+
+=== sensitivity (adult/sex_race) ===
+ grid:     [(10, 0.087, 0.805), (25, 0.085, 0.806), (50, 0.087, 0.804), (100, 0.086, 0.801)]
+ cal_frac: [(0.25, 0.075, 0.719), (0.5, 0.081, 0.778), (1.0, 0.087, 0.804)]
+
+=== Proposition 1 validity (frac. of draws with true worst-group error > alpha; ours must be <= delta=0.1) ===
+              global: 1.000
+    global_conformal: 0.860
+   group_conditional: 0.020
